@@ -1,0 +1,9 @@
+{% autoescape off %}Hola{% if user.name %}, {{ user.name }}{% endif %}:
+
+Para confirmar tu correo en Hallu, abre este enlace:
+
+{{ activate_url }}
+
+Si no creaste una cuenta en Hallu, puedes ignorar este mensaje.
+
+El equipo de Hallu{% endautoescape %}
