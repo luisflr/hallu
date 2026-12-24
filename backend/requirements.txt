@@ -1,0 +1,6 @@
+Django>=5.2,<5.3
+djangorestframework>=3.16,<4
+django-allauth[socialaccount]>=65.10,<66
+django-environ>=0.12,<1
+psycopg[binary]>=3.2,<4
+gunicorn>=23,<28
